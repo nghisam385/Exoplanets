@@ -1,0 +1,987 @@
+/* ============================ */
+/*     GLOBAL style.css  */
+/* ============================ */
+/* Space Background */
+html {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  background-image: url('../svg/galaxy.jpg');
+  background-repeat: repeat;
+  background-size: auto;
+  background-attachment: fixed;
+  background-position: top left;
+  color: white;
+  font-family: 'Outfit', sans-serif;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/*Main Header */
+#main-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 15px 0;
+  background: transparent; /* Completely transparent */
+  backdrop-filter: blur(5px); /* Subtle blur to maintain readability */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  z-index: 10000;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1); /* Very subtle shadow */
+}
+
+.site-title{
+  padding-left: 1em;
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.header-content h1 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #feca57;
+  text-shadow:
+    0 0 20px rgba(254, 202, 87, 0.8),
+    0 0 40px rgba(254, 202, 87, 0.4),
+    2px 2px 4px rgba(0, 0, 0, 0.8);
+  margin: 0;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 8px 16px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+}
+
+/* Progress Labels (Clickable Section Links) */
+.progress-labels {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  padding: 10px 1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(5px);
+  color: #ccc;
+  text-shadow: 0 0 5px black;
+  z-index: 10000;
+  transition: all 0.3s ease;
+}
+
+.progress-labels a {
+  transition: all 0.3s ease;
+  padding: 6px 10px;
+  border-radius: 12px;
+  color: #ccc;
+  text-decoration: none;
+  background: rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.progress-labels a:hover,
+.progress-labels a.active {
+  background: rgba(254, 202, 87, 0.1);
+  color: #feca57;
+  text-shadow: 0 0 8px rgba(254, 202, 87, 0.5);
+}
+
+/* Shrink style */
+.progress-labels.scrolled {
+  padding: 4px 1rem;
+  font-size: 0.75rem;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+/* Offset first section so it doesn't hide behind header + progress bar */
+.scroll-section:first-of-type {
+  padding-top: 100px;
+}
+
+#timeline {
+  margin-top: 0;
+}
+
+#timeline-text {
+  padding: 1em;
+  text-align: center;
+
+  p {
+    margin: 10px;
+  }
+}
+
+/*moved camille's style.css to camille-style.css */
+
+/* ============================ */
+/*  Nghi's style.css   START    */
+/* ============================ */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+#nghiTop3 {
+  display: flex;
+  margin: 3em;
+  gap: 2em;
+}
+
+
+
+#top3TextNghi {
+  flex: 1;
+  margin: auto;
+
+  p, ul {
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+}
+
+#top3Overall {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 1rem;
+  color: white;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  max-width: 500px;
+  flex: 1;
+  max-height: fit-content;
+}
+
+#solarExplorer {
+  display: flex;
+  width: 100%;
+  height: 100%; /* Fill viewport */
+  overflow: hidden;
+  justify-content: center;
+}
+
+#filterSolarSystem {
+  width: 300px;
+  font-size: 12px;
+  height: min-content;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1rem;
+  margin: 1rem;
+  background-color: #1e1e2f;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.3);
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+#infoSolarSystem {
+  width: 300px;
+  font-size: 12px;
+  height: min-content;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1rem;
+  margin: 1rem;
+  background-color: #1e1e2f;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.3);
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+#filterSolarSystem input,
+#filterSolarSystem select,
+#filterSolarSystem button {
+  width: 100%;
+  padding: 0.5rem;
+  border-radius: 8px;
+  border: none;
+  background-color: #2c2c3e;
+  color: white;
+  font-size: 15px;
+}
+
+#solarDropdown {
+  width: 100%;
+}
+
+#lastCanvas {
+  flex: 1; /* Take all remaining space */
+  height: 100%;
+  margin-top: 1em;
+  margin-bottom: 1em;
+  max-width: 600px;
+  position: relative;
+  background: transparent; /* or none */
+}
+
+#lastCanvas canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#searchSolar {
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background-color: #2c2c3e;
+  color: white;
+}
+
+/* Dropdowns */
+select {
+  padding: 0.5rem;
+  border-radius: 8px;
+  background-color: #2c2c3e;
+  color: white;
+  border: none;
+}
+
+/* Pause/Play button */
+#pausePlayButton {
+  background-color: #444;
+  color: white;
+  border: none;
+  padding: 0.5rem 0.8rem;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+#pausePlayButton:hover {
+  background-color: #666;
+}
+
+#playPauseIcon {
+  font-size: 1.2rem;
+}
+
+/* Tooltip styling */
+#nghi-tooltip {
+  flex: 1;
+  padding: 6px 10px;
+  background: #2c2c3e;
+  color: #fff;
+  border-radius: 6px;
+  pointer-events: none;
+  font-size: 0.875rem;
+  z-index: 10;
+  display: block;
+}
+
+.glossary {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.glossary li {
+  padding: 8px 12px;
+  margin-bottom: 6px;
+  border-radius: 8px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.sep {
+  margin-top: 5px;
+  margin-bottom: 5px;
+  display: inline-block;
+}
+
+#solarExplorer label {
+  font-size: 14px;
+}
+
+.b-label {
+  margin-bottom: 2px;
+  display: inline-block;
+}
+
+#increaseExoplanet {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 1rem;
+  color: white;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  flex: 1;
+  max-height: fit-content;
+}
+
+#increaseExoplanetText {
+  flex: 1;
+}
+
+.side-by-side-container, #increaseDiscovery {
+  align-items: center;
+}
+
+#increaseExoplanetText, .right-side {
+  text-align: center;
+}
+
+.Exogrid .tick line {
+  stroke: white;
+  stroke-opacity: 0.15;
+  shape-rendering: crispEdges;
+}
+
+.Exogrid path {
+  display: none;
+}
+
+#increaseDiscovery {
+  display: flex;
+  padding: 3rem;
+  gap: 2em;
+}
+
+.intro-subsections {
+  max-width: 80%;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 1rem;
+  color: white;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.instructionExplorer {
+  margin-left: 1em;
+}
+
+/* ============================ */
+/* Nghi's style.css  END        */
+/* ============================ */
+
+/* ============================ */
+/* Jacquelyn's style.css  START */
+/* ============================ */
+
+/* #section-discoveries { */
+  /* min-height: 100vh; */
+/* } */
+
+#exoplanet-map-container {
+  width: 100%;
+  max-width: 900px;
+  height: 650px;
+  margin: 20px auto;
+  background-color: #0d0d1a;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+  overflow: hidden;
+  padding: 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#exoplanet-map-container svg {
+  display: block;
+  margin: auto;
+}
+
+.axis text {
+  fill: #ccc;
+  font-size: 11px;
+}
+
+.axis path, .axis line {
+  stroke: #555;
+}
+
+.grid line {
+  stroke: #444;
+  stroke-opacity: 0.7;
+  shape-rendering: crispEdges;
+}
+
+.highlight-border {
+  stroke: gold;
+  stroke-width: 2.5px;
+  fill: none;
+}
+
+.exoplanet-label {
+  fill: white;
+  font-size: 10px;
+  font-weight: bold;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.8);
+}
+
+.colorbar-axis text {
+  fill: #ccc;
+  font-size: 10px;
+}
+
+.colorbar-label {
+  fill: #ccc;
+  font-size: 12px;
+  font-weight: bold;
+  text-anchor: middle;
+}
+
+.section-title {
+  font-size: 2.5em;
+  color: #fff;
+  margin-bottom: 20px;
+  text-align: center;
+  width: 100%;
+}
+
+/* ============================ */
+/* Jacquelyn's style.css  END   */
+/* ============================ */
+
+
+/* ============================ */
+/* Royces's style.css  start  */
+/* ============================ */
+
+.chart-wrapper-outer {
+  gap: 1em;              /* space between chart and list   */
+  /* align-items:flex-start; /* top-align the two blocks        */
+  margin: 1em;
+  display: flex;
+  flex-direction: row;
+  padding: 2em;
+  align-items: center;
+}
+
+.chart-wrapper-left {
+  flex: 1;
+}
+
+.chart-wrapper-right {
+  width: 0;
+  display: none;
+  text-align: center;
+}
+
+.bar-chart {
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 1rem;
+  color: white;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  flex: 1;
+  max-width: 590px;
+}
+
+.bar-chart svg {
+  width: 100%;
+}
+
+#top3-title {
+  margin-top: 0;
+}
+
+.top3chart {
+  min-width: fit-content;
+  max-width: 450px;
+  padding: 2.5rem;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 1rem;
+  color: white;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.top3chart svg {
+  width: 100%;
+}
+
+#heatmapTop3 {
+  display: flex;
+  margin: 1em;
+  gap: 1em;
+}
+
+#top3HeatText {
+  flex: 1;
+}
+
+/* 3️⃣  Make the sidebar hug the right edge */
+#top3 {
+  /*  margin-left:auto;   ←  REMOVE or comment out */
+  color:#fff;
+  font-family:sans-serif;
+  flex: 1;
+  /* optional: fixed width if you don't want it too wide */
+  /* width:180px; */
+}
+
+.spider {
+  width:250px;             /* tweak to taste */
+  height:250px;
+}
+.spider text {
+  fill:#fff;
+  font-size:9px;
+  text-anchor:middle;
+}
+
+/* ─────────── 1) Centered Chart Container ─────────── */
+/* .chart-wrapper-outer {
+  display: flex;
+  flex-direction: column;
+} */
+
+/* The actual chart area */
+/* .chart-wrapper {
+  background: transparent;       or a subtle panel background
+  min-height: 500px;             or whatever min‐height you prefer
+  margin: 0 auto;
+  position: relative;
+} */
+
+.chart-row {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  transition: all 0.4s ease;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.search-and-chart {
+  flex-shrink: 0;
+  transition: margin-left 0.4s ease;
+}
+
+/* Hidden by default */
+#details-panel {
+  width: 500px;
+  max-width: 40%;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+}
+
+/* Shown when toggled */
+#details-panel.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+
+/* ─────────── 2) “Show More Details” / “Close” Buttons ─────────── */
+.toggle-button, .close-button {
+  border: none;
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  border-radius: 4px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+/* Show More Details: place top-right of chart-wrapper-outer */
+.toggle-button {
+  z-index: 1002; /* above chart but below dropdowns */
+}
+
+/* Close button inside the sliding panel, top-right corner */
+.close-button {
+  top: 10px;
+  right: 10px;
+  background: rgba(255,255,255,0.8);
+  z-index: 1003;
+}
+html, body {
+  overflow-x: hidden;
+}
+/* ─────────── 3) Sliding Details Panel ─────────── */
+/* #details-panel {
+  position: fixed;
+  top: 0; */
+  /* right: -35vw;                   /* hide off-screen to the right (35% of viewport) */
+  /* width: 35vw;                    panel width = 35% of viewport width */ */
+  /* height: 100vh;
+  background: rgba(30, 30, 40, 0.95);
+  color: #eee;
+  box-shadow: -2px 0 8px rgba(0,0,0,0.6);
+  overflow-y: auto;
+  transition: right 0.3s ease; */
+  /* z-index: 1100;                  sits above the chart (1000), but below the close button (1003) */
+  /* display: flex;
+  flex-direction: column;
+} */
+
+/* When panel has .open class, slide it into view */
+/* #details-panel.open {
+  right: 0;
+} */
+
+/* Panel header */
+.details-header {
+  position: relative;
+  padding: 1rem;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.details-header h3 {
+  margin: 0 2.5rem 0.5rem 0;
+  font-size: 1.25rem;
+  color: #4ecdc4;
+}
+
+.details-header ol {
+  margin: 0 0 1rem 1rem;
+  padding: 0;
+  list-style-type: decimal;
+}
+
+/* Panel content holds the heatmap and text */
+.details-content {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  gap: 1rem;
+}
+
+
+
+/* Explanatory text below the heatmap */
+.details-text {
+  margin-bottom: 1em;
+}
+
+/* ─────────── 4) Ensure dropdowns stay on top of panel ─────────── */
+.search-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  margin: 1rem auto;
+  text-align: center;
+  flex-wrap: wrap;
+  max-width: 800px;
+  width: 100%;
+}
+
+/* ─────────── 5) Tooltip styling (unchanged) ─────────── */
+/* #roytooltip {
+  position: fixed; 
+  pointer-events: none;
+  padding: 6px 10px;
+  background: rgba(0,0,0,0.75);
+  color: #fff;
+  font-size: 12px;
+  border-radius: 4px;
+  visibility: hidden;
+  z-index: 1010; /* on top of everything */
+/*} */
+
+#roytooltip {
+  display: block;
+  position: absolute;            /* keep it on the viewport, not clipped by a parent */
+  pointer-events: none;       /* so you can still hover through */
+  padding: 6px 8px;
+  background: rgba(0, 0, 0, 0.75);
+  color: #fff;
+  font-size: 12px;
+  border-radius: 4px;
+  height: min-content;
+}
+/* Remove the blurry filters and fix the volume button positioning */
+
+/* Remove or comment out the filter on the icon */
+#volume-icon {
+  /* This filter chain converts black to white */
+  filter: invert(1);
+  width: 32px;
+  height: 32px;
+  display: block;
+}
+
+/* Ensure the button is on top and not affected by backdrop filters */
+.volume-button {
+  position: fixed !important;  /* Changed to fixed to ensure it's relative to viewport */
+  bottom: 0px;
+  right: 16px;
+  background: transparent;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+  outline: none;
+  z-index: 99999;
+  isolation: isolate;  /* Prevents backdrop-filter from affecting children */
+}
+
+/* Optional: Add a subtle background to make it more visible */
+.volume-button {
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 50%;
+  backdrop-filter: none !important;  /* Ensure no blur effect */
+}
+
+.volume-button:hover {
+  background: rgba(0, 0, 0, 0.7);
+}
+
+/* If you still want the icon to have a specific color, use opacity instead of filters */
+#volume-icon {
+  opacity: 0.9;
+}
+
+.volume-button:hover #volume-icon {
+  opacity: 1;
+}
+
+/* =======
+===================== */
+/* Royces's style.css  END   */
+/* ============================ */
+
+/* Container that holds left and right side */
+.side-by-side-container {
+  display: flex;
+  height: min-content;
+  padding: 3rem;
+  gap: 2em;
+}
+
+/* Left side: plot or images */
+.left-side {
+  /* flex: 1 1 60%;
+  min-width: 300px; */
+  flex: 1;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 1rem;
+  color: white;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  max-height: fit-content;
+}
+
+/* Right side: text */
+.right-side {
+  /* flex: 1 1 40%;
+  color: #fff;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  padding-left: 1rem; */
+  flex: 1;
+  height: min-content;
+}
+
+/* @media (max-width: 768px) {
+  .side-by-side-container {
+    flex-direction: column;
+  }
+  .left-side, .right-side {
+    flex: none;
+    width: 100%;
+    padding-left: 0;
+  }
+} */
+
+/* Timeline display */
+#timeline-container {
+  position: relative;
+}
+.tooltip {
+  position: absolute;
+  background: rgba(0, 0, 0, 0.75);
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+#section-intro.hero {
+  background-color: none;
+  padding: 50px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#section-timeline {
+  padding: 50px 15px;
+  max-width: 1200px;
+  margin: 0 auto; /* Center the section horizontally */
+}
+
+/* Cohesive Website Styling from here */
+
+/* Reset margins and paddings if not done globally */
+body, h1, h2, p, ul, ol, li {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#section-intro.hero {
+  background-color: none;
+  padding: 50px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-container {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-text {
+  flex: 1 1 500px;
+  padding: 20px;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.hero-text .highlight {
+  color: rgb(61, 83, 157);
+}
+
+.hero-text p {
+  margin: 20px 0;
+  font-size: 1.1rem;
+  color: #666;
+  max-width: 600px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.hero-buttons .btn {
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.hero-buttons .primary {
+  background-color: rgb(61, 83, 157);
+  color: #fff;
+}
+
+.hero-buttons .secondary {
+  background-color: #fff;
+  color: #000;
+  border: 2px solid #ccc;
+}
+
+.hero-image {
+  flex: 1 1 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-image img {
+  max-width: 90%;
+  height: auto;
+  border-radius: 20px;
+}
+
+.hero-container {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.team-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  text-align: center;
+  border: none;
+  gap: 1em;
+  border-radius: 1rem;
+  background-color: rgba(255, 255, 255, 0.1);
+  max-width: 90%;
+  margin: 0 auto;
+}
+
+.team-list li {
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  font-weight: bold;
+  align-content: center;
+  flex: 1;
+  padding: 0.5rem 1rem;
+  border-radius: 0.75rem;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* ============================ */
+/*     GLOBAL style.css  */
+/* ============================ */
+/* Space Background */
+html {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  background-image: url('../svg/galaxy.jpg');
+  background-repeat: repeat;
+  background-size: auto;
+  background-attachment: fixed;
+  background-position: top left;
+  color: white;
+  font-family: 'Outfit', sans-serif;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
